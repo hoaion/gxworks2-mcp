@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Local / machine specific
+.claude/
+*.log
+_migrate_log.txt
+doctor_report.txt
+
+# GX Works2 projects and archives
+*.gxw
+*.zip

@@ -1,0 +1,46 @@
+{
+ "tag": "v060list",
+ "module": "D:\\AI\\MCP\\gxworks2-mcp\\src\\gxworks2_mcp\\__init__.py",
+ "project": "C:\\Users\\YOUR_USER\\Documents\\GXWorks2-MCP\\edit_v060list.gxw",
+ "n_edits": 200,
+ "steps": [
+  {
+   "step": "1 gx_open_project",
+   "seconds": 3.21,
+   "ok": true,
+   "error": null,
+   "result": "{\"ok\": true, \"how\": \"Project > Open\", \"title\": \"MELSOFT Series GX Works2 ...t Life\\\\Documents\\\\GXWorks2-MCP\\\\edit_v060list.gxw - [[PRG]Write MAIN 1563 Step]\"}"
+  },
+  {
+   "step": "2 gx_read_program",
+   "seconds": 0.89,
+   "ok": true,
+   "error": null,
+   "result": "{\"ok\": true, \"method\": \"csv\", \"total_steps\": 1563, \"end_step\": 1562, \"rung_count\": 330, \"rungs\": [{\"rung\": 1, \"start_step\": 0, \"instructions\": [\"LD X000\", \"OR M100\", \"ANI X001\", \"OUT M100\"], \"steps\": [0, 1, 2, 3], \"statement\": \"Nhom 1: dieu khien rung 1 den 10\", \"notes\": {\"3\": \"Ngo ra rung 1\"}}, {\"rung\": 2, \"start_step\": 4, \"instructions\": [\"LD M100\", \"OUT Y000\"], \"steps\": [4, 5]}, {\"rung\": 3, \"start_step\": 6, \"instructions\": [\"LD M100\", \"OUT T0 K10\"], \"steps\": [6, 7]}, {\"rung\": 4, \"start_step\": 10, \"instructions\": [\"LD T0\", \"OUT Y001\"], \"steps\": [10, 11]}, {\"rung\": 5, \"start_step\": 12, \"instructions\": [\"LD X002\", \"MOV K123 D0\"], \"steps\": [12, 13]}, {\"rung\": 6, \"start_step\": 18, \"instructions\": [\"LD X003\", \"INCP D1\"], \"steps\": [18, 19]}, {\"rung\": 7, \"start_step\": 22, \"instructions\": [\"LD X004\", \"OUT C0 K3\"], \"steps\": [22, 23]}, {\"rung\": 8, \"start_step\": 26, \"instructions\": [\"LD C0\", \"OUT Y002\"], \"steps\": [26, 27]}, {\"rung\": 9, \"start_step\": 28, \"instructions\": [\"LD X005\", \"RST C0\"], \"steps\": [28, 29]}, {\"rung\": 10, \"start_step\": 31, \"instructions\": [\"LD X060\", \"AND X017\", \"ANI X011\", \"OUT M1000\"], \"steps\": [31, 32, 33, 34]}, {\"rung\": 11, \"start_step\": 35, \"instructions\": [\"LD X067\", \"OR M1001\", \"ANI X031\", \"AND M1000\", \"OUT M1001\"], \"steps\": [35, 36, 37, 38, 39], \"statement\": \"Nhom 2: dieu khien rung 11 den 20\"}, {\"rung\": 12, \"start_step\": 40, \"instructions\": [\"LD X063\", \"AND X067\", \"LD X015\", \"ANI X055\", \"ORB\", \"OUT M1002\"], \"steps\": [40, 41, 42, 43, 44, 45]}, {\"rung\": 13, \"start_step\": 46, \"instructions\": [\"LD M1000\", \"MPS\", \"AND X015\", \"OUT M1003\", \"MPP\", \"ANI X025\", \"OUT M1004\"], \"steps\": [46, 47, 48, 49, 50, 51, 52], \"notes\": {\"52\": \"Ngo ra rung 13\"}}, {\"rung\": 14, \"start_step\": 53, \"instructions\": [\"LD M1004\", \"OUT T10 K8\"], \"steps\": [53, 54]}, {\"rung\": 15, \"start_step\": 57, \"instructions\": [\"LD M1004\", \"MOV K429 D100\"], \"steps\": [57, 58]}, {\"rung\": 16, \"start_step\": 63, \"instructions\": [\"LD M1004\", \"ADD D100 K5 D101\"], \"steps\": [63, 64]}, {\"rung\": 17, \"start_step\": 71, \"instructions\": [\"LD X010\", \"OR X070\", \"LD X064\", \"OR X043\", \"ANB\", \"OUT M1005\"], \"steps\": [71, 72, 73, 74, 75, 76]}, {\"rung\": 18, \"start_step\": 77, \"instructions\": [\"LDI M1001\", \"AND X025\", \"SET M1006\"], \"steps\": [77, 78, 79]}, {\"rung\": 19, \"start_step\": 80, \"instructions\": [\"LD X070\", \"RST M1006\"], \"steps\": [80, 81]}, {\"rung\": 20, \"start_step\": 82, \"instructions\": [\"LD M1000\", \"OUT C10 K26\"], \"steps\": [82, 83]}, {\"rung\": 21, \"start_step\": 86, \"instructions\": [\"LD M1006\", \"OUT Y010\"], \"steps\": [86, 87], \"statement\": \"Nhom 3: dieu khien rung 21 den 30\"}, {\"rung\": 22, \"start_step\": 88, \"instructions\": [\"LD M1002\", \"AND X073\", \"ANI X012\", \"OUT M1007\"], \"steps\": [88, 89, 90, 91]}, {\"rung\": 23, \"start_step\": 92, \"instructions\": [\"LD X066\", \"OR M1008\", \"ANI X045\", \"AND M1006\", \"OUT M1008\"], \"steps\": [92, 93, 94, 95, 96]}, {\"rung\": 24, \"start_step\": 97, \"instructions\": [\"LD M1004\", \"AND X075\", \"LD X077\", \"ANI X037\", \"ORB\", \"OUT M1009\"], \"steps\": [97, 98, 99, 100, 101, 102], \"notes..."
+  },
+  {
+   "step": "3 gx_edit_rungs (200 replace)",
+   "seconds": 421.37,
+   "ok": true,
+   "error": null,
+   "result": "{\"ok\": true, \"method\": \"list\", \"applied\": [{\"edit\": 200, \"ok\": true}, {\"edit\": 199, \"ok\": true}, {\"edit\": 198, \"ok\": true}, {\"edit\": 197, \"ok\": true}, {\"edit\": 196, \"ok\": true}, {\"edit\": 195, \"ok\": true}, {\"edit\": 194, \"ok\": true}, {\"edit\": 193, \"ok\": true}, {\"edit\": 192, \"ok\": true}, {\"edit\": 191, \"ok\": true}, {\"edit\": 190, \"ok\": true}, {\"edit\": 189, \"ok\": true}, {\"edit\": 188, \"ok\": true}, {\"edit\": 187, \"ok\": true}, {\"edit\": 186, \"ok\": true}, {\"edit\": 185, \"ok\": true}, {\"edit\": 184, \"ok\": true}, {\"edit\": 183, \"ok\": true}, {\"edit\": 182, \"ok\": true}, {\"edit\": 181, \"ok\": true}, {\"edit\": 180, \"ok\": true}, {\"edit\": 179, \"ok\": true}, {\"edit\": 178, \"ok\": true}, {\"edit\": 177, \"ok\": true}, {\"edit\": 176, \"ok\": true}, {\"edit\": 175, \"ok\": true}, {\"edit\": 174, \"ok\": true}, {\"edit\": 173, \"ok\": true}, {\"edit\": 172, \"ok\": true}, {\"edit\": 171, \"ok\": true}, {\"edit\": 170, \"ok\": true}, {\"edit\": 169, \"ok\": true}, {\"edit\": 168, \"ok\": true}, {\"edit\": 167, \"ok\": true}, {\"edit\": 166, \"ok\": true}, {\"edit\": 165, \"ok\": true}, {\"edit\": 164, \"ok\": true}, {\"edit\": 163, \"ok\": true}, {\"edit\": 162, \"ok\": true}, {\"edit\": 161, \"ok\": true}, {\"edit\": 160, \"ok\": true}, {\"edit\": 159, \"ok\": true}, {\"edit\": 158, \"ok\": true}, {\"edit\": 157, \"ok\": true}, {\"edit\": 156, \"ok\": true}, {\"edit\": 155, \"ok\": true}, {\"edit\": 154, \"ok\": true}, {\"edit\": 153, \"ok\": true}, {\"edit\": 152, \"ok\": true}, {\"edit\": 151, \"ok\": true}, {\"edit\": 150, \"ok\": true}, {\"edit\": 149, \"ok\": true}, {\"edit\": 148, \"ok\": true}, {\"edit\": 147, \"ok\": true}, {\"edit\": 146, \"ok\": true}, {\"edit\": 145, \"ok\": true}, {\"edit\": 144, \"ok\": true}, {\"edit\": 143, \"ok\": true}, {\"edit\": 142, \"ok\": true}, {\"edit\": 141, \"ok\": true}, {\"edit\": 140, \"ok\": true}, {\"edit\": 139, \"ok\": true}, {\"edit\": 138, \"ok\": true}, {\"edit\": 137, \"ok\": true}, {\"edit\": 136, \"ok\": true}, {\"edit\": 135, \"ok\": true}, {\"edit\": 134, \"ok\": true}, {\"edit\": 133, \"ok\": true}, {\"edit\": 132, \"ok\": true}, {\"edit\": 131, \"ok\": true}, {\"edit\": 130, \"ok\": true}, {\"edit\": 129, \"ok\": true}, {\"edit\": 128, \"ok\": true}, {\"edit\": 127, \"ok\": true}, {\"edit\": 126, \"ok\": true}, {\"edit\": 125, \"ok\": true}, {\"edit\": 124, \"ok\": true}, {\"edit\": 123, \"ok\": true}, {\"edit\": 122, \"ok\": true}, {\"edit\": 121, \"ok\": true}, {\"edit\": 120, \"ok\": true}, {\"edit\": 119, \"ok\": true}, {\"edit\": 118, \"ok\": true}, {\"edit\": 117, \"ok\": true}, {\"edit\": 116, \"ok\": true}, {\"edit\": 115, \"ok\": true}, {\"edit\": 114, \"ok\": true}, {\"edit\": 113, \"ok\": true}, {\"edit\": 112, \"ok\": true}, {\"edit\": 111, \"ok\": true}, {\"edit\": 110, \"ok\": true}, {\"edit\": 109, \"ok\": true}, {\"edit\": 108, \"ok\": true}, {\"edit\": 107, \"ok\": true}, {\"edit\": 106, \"ok\": true}, {\"edit\": 105, \"ok\": true}, {\"edit\": 104, \"ok\": true}, {\"edit\": 103, \"ok\": true}, {\"edit\": 102, \"ok\": true}, {\"edit\": 101, \"ok\": true}, {\"edit\": 100, \"ok\": true}, {\"edit\": 99, \"ok\": true}, {\"edit\": 98, \"ok\": true}, {\"edit\": 97, \"ok\": true}, {\"edit\": 96, \"ok\": true}, {\"edit\": 95, \"ok\": true}, {\"edit\": 94, \"ok\": true}, {\"edit\": 93, \"ok\": true}, {\"edit\": 92, \"ok\": true}, {\"edit\": 91, \"ok\": tru..."
+  }
+ ],
+ "started": "2026-11-24 21:12:07",
+ "method": "list",
+ "saved": true,
+ "edit_seconds_total": 422.27,
+ "total_seconds": 425.49,
+ "verify": {
+  "instructions_expected": 1175,
+  "instructions_in_gx": 1175,
+  "program_identical": true,
+  "rungs": 330,
+  "statements": 11,
+  "notes": 15,
+  "statements_before": 33,
+  "notes_before": 32,
+  "file_mtime": "21:19:18"
+ },
+ "finished": "2026-11-24 21:19:20"
+}

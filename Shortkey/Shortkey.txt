@@ -1,0 +1,219 @@
+Thống kế các Shortkey này:
+List of Shortcut Keys
+Shortcut keys available in GX Works2.
+
+Common Shortcut Keys
+Shortcut keys that can be used irrespective of editing target.
+
+
+Shortcut key Corresponding Menu Overview 
+Ctrl + N New Create a new project. 
+Ctrl + O Open Open a saved project. 
+Ctrl + S Save Overwrite a project. 
+Ctrl + P Print Print data such as sequence program or devices. 
+F1 GX Works2 Help Display GX Works2 Help window. 
+Ctrl + X Cut Cut the selected data or ranges. 
+Ctrl + C Copy Copy the selected data or ranges. 
+Ctrl + V Paste Cut at the cursor position/Paste the copied data. 
+Ctrl + Z Undo Undo the last operation. 
+Ctrl + Y Redo Redo the operation that is canceled by [Undo] 
+Ctrl + F Find Device Find device. 
+Ctrl + Alt + F7 Find Contact or Coil Find contact or coil that is corresponding to the specified device. 
+F3 Start Monitoring Start monitoring the operation target window. 
+Alt + F3 Stop Monitoring Stop monitoring the operation target window. 
+Shift + Enter Change Current Value Change ON/OFF value of device and label using in program in ladder, SFC (Zoom). 
+F4 Compile/Build Compile the program that is currently editing. 
+Shift + F4 Compile/Online Program Change Write a sequence program to the programmable controller CPU after compiling. 
+Shift + Alt + F4 Compile (All Programs)/Rebuild All Compile all programs in a project. 
+List of Shortcut Keys
+Shortcut keys available in GX Works2.
+
+Shortcut keys for ladder editor
+Shortcut keys available in ladder editor.
+
+
+Shortcut key Corresponding Menu Overview 
+F5 Open Contact Write an open contact at the cursor position. 
+Shift + F5 Open Branch Write an open branch at the cursor position. 
+F6 Close Contact Write a close contact at the cursor position. 
+Shift + F6 Close Branch Write a close branch at the cursor position. 
+F7 Coil Write a coil at the cursor position. 
+F8 Application Instruction Write an application instruction at the cursor position. 
+F9 Horizontal Line Write a horizontal line at the cursor position. 
+Shift + F9 Vertical Line Write a vertical line at the cursor position. 
+Ctrl + F9 Delete Horizontal Line Delete a horizontal line at the cursor position. 
+Ctrl + F10 Delete Vertical Line Delete a vertical line at the cursor position. 
+Shift + F7 Rising Pulse Write a rising pulse at the cursor position. 
+Shift + F8 Falling Pulse Write a falling pulse at the cursor position. 
+Alt + F7 Rising Pulse Branch Write a rising pulse branch at the cursor position. 
+Alt + F8 Falling Pulse Branch Write a falling pulse branch at the cursor position. 
+Shift + Alt + F5 Rising Pulse Close Write a rising pulse close at the cursor position. 
+Shift + Alt + F6 Falling Pulse Close Write a falling pulse close at the cursor position. 
+Shift + Alt + F7 Rising Pulse Close Branch Write a rising pulse close branch at the cursor position. 
+Shift + Alt + F8 Falling Pulse Close Branch Write a falling pulse close branch at the cursor position. 
+Alt + F5 Operation Result Rising Pulse Write an operation result rising pulse at the cursor position. 
+Ctrl + Alt + F5 Operation Result Falling Pulse Write an operation result falling pulse at the cursor position. 
+Ctrl + Alt + F10 Invert Operation Results Write an invert operation result at the cursor position. 
+F10 Edit Line Enter line at the cursor position. 
+Alt + F9 Delete Line Delete a vertical line from the cursor position. 
+Ctrl + B Insert Inline Structured Text Box Insert inline structured text box. 
+Ctrl + L Line Statement List Display line statement that is used in a program. 
+Ctrl + Alt + F1 Display Template Insert template corresponding to instruction/function/control syntax. 
+Alt + <- Mark Template (Left) In every selection for menu, make the parameters for template selective status from its left side. 
+Alt + -> Mark Template (Right) In every selection for menu, make the parameters for template selective status from its right side. 
+Shift + F2 Read Mode Switch the current opening windows to 'Read Mode'. 
+F2 Read Mode Switch the current opening windows to 'Write Mode'. 
+F3 Monitor Mode Switch the current opening windows to 'Monitor Mode' while monitoring. 
+Shift + F3 Monitor (Write Mode) Switch the current opening windows to 'Monitor (Write Mode)' while monitoring. 
+Ctrl + Alt + F6 Device Display Display actual device assigned by compiling. 
+Ctrl + Alt + V Continuous Paste Continuously paste the selected range downward with device No. increments which is included in cut or copied ladder. 
+Shift + Insert Insert Row Insert a row at the cursor position. 
+Shift + Delete Delete Row Delete a row of the cursor position. 
+Ctrl + Insert Insert Column Insert a column at the cursor position. 
+Ctrl + Delete Delete Column Delete a column of the cursor position. 
+Ctrl + Shift + -> Connect Line to Right-Side Symbol Connect the horizontal line to the ladder symbol at the right side of the cursor position. 
+Ctrl + Shift + <- Connect Line to Left-Side Symbol Connect the horizontal line to the ladder symbol at the left side of the cursor position. 
+Ctrl + -> Enter/Delete HLine Rightward Enter/delete the horizontal line to right direction from the cursor position. 
+Ctrl + <- Enter/Delete HLine Leftward Enter/delete the horizontal line to left direction from the cursor position. 
+Ctrl + Down Enter/Delete VLine Downward Enter/delete the vertical line to down direction from the cursor position. 
+Ctrl + Up Enter/Delete VLine Upward Enter/delete the vertical line to upper direction from the cursor position. 
+Ctrl + / Switch Open/Close Contact Switch open contact and close contact. 
+Ctrl + ; Switch Statement/Note Type Switch the statement/not type. 
+Ctrl + Alt + Enter Instruction Partial Edit Open the ladder input window while the first parameter is selected. 
+Alt + ->/<- - Switch the selected device/label by ladder input window. ->/<-Switch the selected device/label by key. 
+Alt + Up/Down - Increment/Decrement the device/label in the ladder input window . 
+Ctrl + Space - Display the potential instruction/label in the ladder input window . 
+Ctrl + Up/Down/Right/Left - Move cursor in the editing window in displaying the ladder input window . 
+Ctrl + G Jump Display the specified row. 
+Ctrl + Alt + PgDown Jump to Next Ladder Block Start Jump the cursor from the current position to the start of the next ladder block. 
+Ctrl + Alt + PgUp Jump to Previous Ladder Block Start Jump the cursor from the current position to the start of the previous ladder block. 
+Ctrl + Alt + E Next device Jump to the device same as cursor position. 
+Ctrl + Alt + D Next contact Jump to the contact that use the device same as cursor position. 
+Ctrl + Alt + F Next coil Jump to the coil that use the device same as cursor position. 
+Ctrl + Alt + R Back Put the cursor back to the start jump of 'next device' 'next contact' 'next coil'. 
+Ctrl + F5 Comment Display device comment. 
+Ctrl + F7 Statement Display statement. 
+Ctrl + F8 Note Display note. 
+Ctrl + -/
+Ctrl + Num - * 1 Non-Display Ladder Block. Hide ladder block. 
+Ctrl + +/
+Ctrl + Num + * 1 Display Ladder Block Display the hidden ladder block. 
+Ctrl + 
+Scroll up the Mouse Wheel Bigger Make the display size of characters in edit window bigger. 
+Ctrl + 
+Scroll down the Mouse Wheel Smaller Make the display size of characters in edit window bigger. 
+Ctrl + Shift + Enter Tile FB Horizontally Tile ladder editor and program editor for function blocks horizontally. 
+Ctrl + R Back to Zoom SFC Block Display the start SFC for Zoom. 
+Shift + Alt + Up/Down/Left/Right Up/Down/Left/Right Move cursor up/down/left/right in the SFC. 
+Ctrl + F1 Open Instruction Help Display instruction help. 
+Space - Display find window . 
+F1 Instruction Help Display the detail description for instructions. 
+Ctrl + Shift + = - Insert substitution operator (:=) during editing inline ST. 
+*1 : 'Num' is a numeric key. 
+List of Shortcut Keys
+Shortcut keys available in GX Works2.
+
+Shortcut keys for structured ladder editor
+Shortcut keys available in structured ladder editor.
+
+
+Shortcut key Corresponding Menu Overview 
+Ctrl + Q Select Mode Input format to place contact/coil. 
+Ctrl + T Interconnect Mode Input format subjected to draw line. 
+Ctrl + Shift + Q Guided Mode/Edit Input format to keyboard. 
+Ctrl + Shift + A Guided Mode/
+Insert Comment Input Area Automatically Increment auto comment to
+the top of added ladder block in editing at guided mode. 
+Ctrl + B Auto-Connect Connect line automatically if specify start and end. 
+Ctrl + W Insert Row Insert a row to the ladder under editing. 
+Ctrl + U Insert Column Insert a column to the ladder under editing. 
+Ctrl + Alt + B New Ladder Block List/Before Add a new ladder block before the currently editing block. 
+Ctrl + Alt + A New Ladder Block List/After Add a new ladder block after the currently editing block. 
+1 Open Contact Write an open contact at the cursor position. 
+2 Close Contact Write a close contact at the cursor position. 
+3 Open Branch Write an open branch at the cursor position. 
+4 Close Branch Write a close branch at the cursor position. 
+5 Vertical Line Write a vertical line at the cursor position. 
+6 Horizontal Line Write a horizontal line at the cursor position. 
+7 Coil Write a coil at the cursor position. 
+8 Function Block Selection Display the Function Block Selection Window 
+9 Input Label Write an input label at the cursor position. 
+0 Output Label Write an output label at the cursor position. 
+Ctrl + J Jump Write a jump at the cursor position. 
+Ctrl + R Return Write a return at the cursor position. 
+Ctrl + M Comment Write a comment input area. 
+Ctrl + Shift + L Ladder Block Label Display the ladder block label editing window. 
+F2 Select label Display label registration/selection window. 
++ Number of Pins/Increment Add the number of parameters for function and function block. 
+- Number of Pins/Delete Delete the number of parameters for function and function block. 
+Ctrl + Num + * 1 Increase Zoom Expand the window one step. 
+Ctrl + Num - * 1 Decrease Zoom Shrink the window one step. 
+Alt + Up/Down - Shrink/expand the ladder block in editing at guided mode. 
+Ctrl + Alt + S Contact/Coil Type/Set Set the contact and coil type. 
+Ctrl + Alt + C Contact/Coil Type/Change Change the order of contact, coil type as follows in every execution.
+- Open Contact -> Close Contact 
+- Coil -> Negation -> Set -> Reset 
+Ctrl + G Jump Jump to the specified ladder block No. 
+Ctrl + Shift + M Change Label-Device-Address Mode Switch the display as Label -> Device -> Address -> Label... 
+Ctrl + Shift + K Change Label-Comment Mode Switch the display as Label -> Comment -> Label... 
+Shift + F2 Open the POU/Set label Open the label setting editor for selected POU. 
+Ctrl + Insert Copy Copy the selected data or ranges. 
+Shift + Delete Cut Cut the selected data or ranges. 
+Shift + Insert Paste Cut at the cursor position/Paste the copied data. 
+Insert Guided Mode/Overwrite, Insert Switch the overwrite/insert mode in editing at guided mode. 
+Ctrl + L Guided Mode/Edit Line Input format will be changed to draw line in editing at guided mode. 
+Ctrl + PgUp - Scroll ladder blocks right. 
+Ctrl + PgDown - Scroll ladder blocks left. 
+F1 Instruction Help Display the detail description for instructions. 
+*1 : 'Num' is a numeric key. 
+List of Shortcut Keys
+Shortcut keys available in GX Works2.
+
+Shortcut keys for label editor
+Shortcut keys available in label editor.
+
+
+Shortcut key Corresponding Menu Overview 
+Shift + Insert New Declaration (Before) Add a row to a row before the cursor position. 
+Shift + Delete Delete Row Delete the row at the cursor position. 
+Ctrl + A Select All Select all rows. 
+Ctrl + +/
+Ctrl + Num + * 1 - Display all rows for the selected row's comment and remarks. 
+Ctrl + -/
+Ctrl + Num - * 1 - Display single row for the selected row's comment and remarks. 
+*1 : 'Num' is a numeric key. 
+
+Shortcut keys for device memory
+Shortcut keys available in device memory.
+
+
+Shortcut key Corresponding Menu Overview 
+Ctrl + I Input Device Input device. 
+Insert Insert Row Insert a row at the cursor position. 
+
+
+Shortcut keys for verification result window
+Shortcut keys available in verification result window.
+
+
+Shortcut key Corresponding Menu Overview 
+Alt + Down Next Mismatch Move to the next mismatch. 
+Alt + Up Previous Mismatch Move to the previous mismatch. 
+Alt + Back Space Return to Result List Display the 'Result List'. 
+Ctrl + Delete Close Detail Result Close the 'Details'. 
+Ctrl + Shift + Delete Close All Detail Result Close the all 'Details'. 
+
+
+Shortcut keys for sampling trace
+Shortcut keys available in sampling trace.
+
+
+Shortcut key Corresponding Menu Overview 
+Shift + Alt + <- - Move vertical axis information line left 10 columns. 
+Shift + Alt + -> - Move vertical axis information line right 10 columns. 
+Ctrl + <- - Move vertical axis information line left 100 columns. 
+Ctrl + -> - Move vertical axis information line right 100 columns. 
+Alt + <- - Move vertical axis information line left to the column that is firstly changed data. 
+Alt + -> - Move vertical axis information line right to the column that is firstly changed data. 
+
+

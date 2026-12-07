@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gxworks2-mcp"
+version = "0.6.3"
+description = "MCP server for offline programming of Mitsubishi GX Works2 (ladder mnemonic + ST)"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=1.2,<2",
+  "openpyxl>=3.1",
+  "pywinauto>=0.6.8; sys_platform == 'win32'",
+  "pywin32>=306; sys_platform == 'win32'",
+  "pillow>=10; sys_platform == 'win32'",
+]
+
+[project.scripts]
+gxworks2-mcp = "gxworks2_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gxworks2_mcp = ["*.ps1"]

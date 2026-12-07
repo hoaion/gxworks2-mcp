@@ -1,0 +1,122 @@
+[
+ {
+  "set": {
+   "X0": true
+  }
+ },
+ {
+  "expect": {
+   "Y0": true
+  },
+  "within": 2,
+  "name": "X0 -> Y0"
+ },
+ {
+  "set": {
+   "X0": false
+  }
+ },
+ {
+  "expect": {
+   "Y0": true
+  },
+  "within": 1,
+  "name": "Y0 tu giu"
+ },
+ {
+  "expect": {
+   "Y1": true
+  },
+  "within": 3,
+  "name": "T0 K10 -> Y1"
+ },
+ {
+  "set": {
+   "X1": true
+  }
+ },
+ {
+  "expect": {
+   "Y0": false,
+   "Y1": false
+  },
+  "within": 2,
+  "name": "X1 dung"
+ },
+ {
+  "set": {
+   "X1": false,
+   "X2": true
+  }
+ },
+ {
+  "expect": {
+   "D0": 123
+  },
+  "within": 2,
+  "name": "MOV K123 D0"
+ },
+ {
+  "set": {
+   "X4": true
+  }
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "set": {
+   "X4": false
+  }
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "set": {
+   "X4": true
+  }
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "set": {
+   "X4": false
+  }
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "set": {
+   "X4": true
+  }
+ },
+ {
+  "expect": {
+   "Y2": true
+  },
+  "within": 2,
+  "name": "C0 K3 -> Y2"
+ },
+ {
+  "set": {
+   "X4": false,
+   "X5": true
+  }
+ },
+ {
+  "expect": {
+   "Y2": false
+  },
+  "within": 2,
+  "name": "RST C0"
+ },
+ {
+  "set": {
+   "X2": false,
+   "X5": false
+  }
+ }
+]

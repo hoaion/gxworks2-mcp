@@ -1,0 +1,18 @@
+{
+  "servers": {
+    "gxworks2": {
+      "type": "stdio",
+      "command": "D:\\AI\\MCP\\gxworks2-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "gxworks2_mcp"
+      ],
+      "env": {
+        "GXMCP_WORKDIR": "C:\\Users\\YOUR_USER\\Documents\\GXWorks2-MCP",
+        "GXMCP_MX_ENABLE": "0",
+        "GXMCP_PLC_WRITE_ENABLE": "1",
+        "GXMCP_SERIAL_SPEED": "38.4"
+      }
+    }
+  }
+}

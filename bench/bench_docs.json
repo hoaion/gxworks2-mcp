@@ -1,0 +1,332 @@
+{
+ "comments": {
+  "X0": "Nút nhấn đầu vào số 0",
+  "Y0": "Đèn báo ngõ ra số 0",
+  "X1": "Nút nhấn đầu vào số 1",
+  "Y1": "Đèn báo ngõ ra số 1",
+  "X2": "Nút nhấn đầu vào số 2",
+  "Y2": "Đèn báo ngõ ra số 2",
+  "X3": "Nút nhấn đầu vào số 3",
+  "Y3": "Đèn báo ngõ ra số 3",
+  "X4": "Nút nhấn đầu vào số 4",
+  "Y4": "Đèn báo ngõ ra số 4",
+  "X5": "Nút nhấn đầu vào số 5",
+  "Y5": "Đèn báo ngõ ra số 5",
+  "X6": "Nút nhấn đầu vào số 6",
+  "Y6": "Đèn báo ngõ ra số 6",
+  "X7": "Nút nhấn đầu vào số 7",
+  "Y7": "Đèn báo ngõ ra số 7",
+  "X10": "Nút nhấn đầu vào số 8",
+  "Y10": "Đèn báo ngõ ra số 8",
+  "X11": "Nút nhấn đầu vào số 9",
+  "Y11": "Đèn báo ngõ ra số 9",
+  "X12": "Nút nhấn đầu vào số 10",
+  "Y12": "Đèn báo ngõ ra số 10",
+  "X13": "Nút nhấn đầu vào số 11",
+  "Y13": "Đèn báo ngõ ra số 11",
+  "X14": "Nút nhấn đầu vào số 12",
+  "Y14": "Đèn báo ngõ ra số 12",
+  "X15": "Nút nhấn đầu vào số 13",
+  "Y15": "Đèn báo ngõ ra số 13",
+  "X16": "Nút nhấn đầu vào số 14",
+  "Y16": "Đèn báo ngõ ra số 14",
+  "X17": "Nút nhấn đầu vào số 15",
+  "Y17": "Đèn báo ngõ ra số 15",
+  "M1000": "Rơ le trung gian 0",
+  "M1001": "Rơ le trung gian 1",
+  "M1002": "Rơ le trung gian 2",
+  "M1003": "Rơ le trung gian 3",
+  "M1004": "Rơ le trung gian 4",
+  "M1005": "Rơ le trung gian 5",
+  "M1006": "Rơ le trung gian 6",
+  "M1007": "Rơ le trung gian 7",
+  "M1008": "Rơ le trung gian 8",
+  "M1009": "Rơ le trung gian 9",
+  "M1010": "Rơ le trung gian 10",
+  "M1011": "Rơ le trung gian 11",
+  "M1012": "Rơ le trung gian 12",
+  "M1013": "Rơ le trung gian 13",
+  "M1014": "Rơ le trung gian 14",
+  "M1015": "Rơ le trung gian 15",
+  "M1016": "Rơ le trung gian 16",
+  "M1017": "Rơ le trung gian 17",
+  "M1018": "Rơ le trung gian 18",
+  "M1019": "Rơ le trung gian 19",
+  "M1020": "Rơ le trung gian 20",
+  "M1021": "Rơ le trung gian 21",
+  "M1022": "Rơ le trung gian 22",
+  "M1023": "Rơ le trung gian 23",
+  "M1024": "Rơ le trung gian 24",
+  "M1025": "Rơ le trung gian 25",
+  "M1026": "Rơ le trung gian 26",
+  "M1027": "Rơ le trung gian 27",
+  "M1028": "Rơ le trung gian 28",
+  "M1029": "Rơ le trung gian 29",
+  "M1030": "Rơ le trung gian 30",
+  "M1031": "Rơ le trung gian 31"
+ },
+ "statements": [
+  {
+   "rung": 1,
+   "text": "Nhom 1: dieu khien rung 1 den 10"
+  },
+  {
+   "rung": 11,
+   "text": "Nhom 2: dieu khien rung 11 den 20"
+  },
+  {
+   "rung": 21,
+   "text": "Nhom 3: dieu khien rung 21 den 30"
+  },
+  {
+   "rung": 31,
+   "text": "Nhom 4: dieu khien rung 31 den 40"
+  },
+  {
+   "rung": 41,
+   "text": "Nhom 5: dieu khien rung 41 den 50"
+  },
+  {
+   "rung": 51,
+   "text": "Nhom 6: dieu khien rung 51 den 60"
+  },
+  {
+   "rung": 61,
+   "text": "Nhom 7: dieu khien rung 61 den 70"
+  },
+  {
+   "rung": 71,
+   "text": "Nhom 8: dieu khien rung 71 den 80"
+  },
+  {
+   "rung": 81,
+   "text": "Nhom 9: dieu khien rung 81 den 90"
+  },
+  {
+   "rung": 91,
+   "text": "Nhom 10: dieu khien rung 91 den 100"
+  },
+  {
+   "rung": 101,
+   "text": "Nhom 11: dieu khien rung 101 den 110"
+  },
+  {
+   "rung": 111,
+   "text": "Nhom 12: dieu khien rung 111 den 120"
+  },
+  {
+   "rung": 121,
+   "text": "Nhom 13: dieu khien rung 121 den 130"
+  },
+  {
+   "rung": 131,
+   "text": "Nhom 14: dieu khien rung 131 den 140"
+  },
+  {
+   "rung": 141,
+   "text": "Nhom 15: dieu khien rung 141 den 150"
+  },
+  {
+   "rung": 151,
+   "text": "Nhom 16: dieu khien rung 151 den 160"
+  },
+  {
+   "rung": 161,
+   "text": "Nhom 17: dieu khien rung 161 den 170"
+  },
+  {
+   "rung": 171,
+   "text": "Nhom 18: dieu khien rung 171 den 180"
+  },
+  {
+   "rung": 181,
+   "text": "Nhom 19: dieu khien rung 181 den 190"
+  },
+  {
+   "rung": 191,
+   "text": "Nhom 20: dieu khien rung 191 den 200"
+  },
+  {
+   "rung": 201,
+   "text": "Nhom 21: dieu khien rung 201 den 210"
+  },
+  {
+   "rung": 211,
+   "text": "Nhom 22: dieu khien rung 211 den 220"
+  },
+  {
+   "rung": 221,
+   "text": "Nhom 23: dieu khien rung 221 den 230"
+  },
+  {
+   "rung": 231,
+   "text": "Nhom 24: dieu khien rung 231 den 240"
+  },
+  {
+   "rung": 241,
+   "text": "Nhom 25: dieu khien rung 241 den 250"
+  },
+  {
+   "rung": 251,
+   "text": "Nhom 26: dieu khien rung 251 den 260"
+  },
+  {
+   "rung": 261,
+   "text": "Nhom 27: dieu khien rung 261 den 270"
+  },
+  {
+   "rung": 271,
+   "text": "Nhom 28: dieu khien rung 271 den 280"
+  },
+  {
+   "rung": 281,
+   "text": "Nhom 29: dieu khien rung 281 den 290"
+  },
+  {
+   "rung": 291,
+   "text": "Nhom 30: dieu khien rung 291 den 300"
+  },
+  {
+   "rung": 301,
+   "text": "Nhom 31: dieu khien rung 301 den 310"
+  },
+  {
+   "rung": 311,
+   "text": "Nhom 32: dieu khien rung 311 den 320"
+  },
+  {
+   "rung": 321,
+   "text": "Nhom 33: dieu khien rung 321 den 330"
+  }
+ ],
+ "notes": [
+  {
+   "rung": 1,
+   "text": "Ngo ra rung 1"
+  },
+  {
+   "rung": 13,
+   "text": "Ngo ra rung 13"
+  },
+  {
+   "rung": 24,
+   "text": "Ngo ra rung 24"
+  },
+  {
+   "rung": 35,
+   "text": "Ngo ra rung 35"
+  },
+  {
+   "rung": 46,
+   "text": "Ngo ra rung 46"
+  },
+  {
+   "rung": 53,
+   "text": "Ngo ra rung 53"
+  },
+  {
+   "rung": 61,
+   "text": "Ngo ra rung 61"
+  },
+  {
+   "rung": 72,
+   "text": "Ngo ra rung 72"
+  },
+  {
+   "rung": 83,
+   "text": "Ngo ra rung 83"
+  },
+  {
+   "rung": 94,
+   "text": "Ngo ra rung 94"
+  },
+  {
+   "rung": 101,
+   "text": "Ngo ra rung 101"
+  },
+  {
+   "rung": 109,
+   "text": "Ngo ra rung 109"
+  },
+  {
+   "rung": 120,
+   "text": "Ngo ra rung 120"
+  },
+  {
+   "rung": 131,
+   "text": "Ngo ra rung 131"
+  },
+  {
+   "rung": 142,
+   "text": "Ngo ra rung 142"
+  },
+  {
+   "rung": 149,
+   "text": "Ngo ra rung 149"
+  },
+  {
+   "rung": 157,
+   "text": "Ngo ra rung 157"
+  },
+  {
+   "rung": 168,
+   "text": "Ngo ra rung 168"
+  },
+  {
+   "rung": 179,
+   "text": "Ngo ra rung 179"
+  },
+  {
+   "rung": 190,
+   "text": "Ngo ra rung 190"
+  },
+  {
+   "rung": 197,
+   "text": "Ngo ra rung 197"
+  },
+  {
+   "rung": 205,
+   "text": "Ngo ra rung 205"
+  },
+  {
+   "rung": 216,
+   "text": "Ngo ra rung 216"
+  },
+  {
+   "rung": 227,
+   "text": "Ngo ra rung 227"
+  },
+  {
+   "rung": 238,
+   "text": "Ngo ra rung 238"
+  },
+  {
+   "rung": 245,
+   "text": "Ngo ra rung 245"
+  },
+  {
+   "rung": 253,
+   "text": "Ngo ra rung 253"
+  },
+  {
+   "rung": 264,
+   "text": "Ngo ra rung 264"
+  },
+  {
+   "rung": 275,
+   "text": "Ngo ra rung 275"
+  },
+  {
+   "rung": 286,
+   "text": "Ngo ra rung 286"
+  },
+  {
+   "rung": 293,
+   "text": "Ngo ra rung 293"
+  },
+  {
+   "rung": 301,
+   "text": "Ngo ra rung 301"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "tag": "v060csv",
+ "module": "D:\\AI\\MCP\\gxworks2-mcp\\src\\gxworks2_mcp\\__init__.py",
+ "project": "C:\\Users\\YOUR_USER\\Documents\\GXWorks2-MCP\\edit_v060csv.gxw",
+ "n_edits": 200,
+ "steps": [
+  {
+   "step": "1 gx_open_project",
+   "seconds": 3.24,
+   "ok": true,
+   "error": null,
+   "result": "{\"ok\": true, \"how\": \"Project > Open\", \"title\": \"MELSOFT Series GX Works2 ...ht Life\\\\Documents\\\\GXWorks2-MCP\\\\edit_v060csv.gxw - [[PRG]Write MAIN 1563 Step]\"}"
+  },
+  {
+   "step": "2 gx_read_program",
+   "seconds": 0.89,
+   "ok": true,
+   "error": null,
+   "result": "{\"ok\": true, \"method\": \"csv\", \"total_steps\": 1563, \"end_step\": 1562, \"rung_count\": 330, \"rungs\": [{\"rung\": 1, \"start_step\": 0, \"instructions\": [\"LD X000\", \"OR M100\", \"ANI X001\", \"OUT M100\"], \"steps\": [0, 1, 2, 3], \"statement\": \"Nhom 1: dieu khien rung 1 den 10\", \"notes\": {\"3\": \"Ngo ra rung 1\"}}, {\"rung\": 2, \"start_step\": 4, \"instructions\": [\"LD M100\", \"OUT Y000\"], \"steps\": [4, 5]}, {\"rung\": 3, \"start_step\": 6, \"instructions\": [\"LD M100\", \"OUT T0 K10\"], \"steps\": [6, 7]}, {\"rung\": 4, \"start_step\": 10, \"instructions\": [\"LD T0\", \"OUT Y001\"], \"steps\": [10, 11]}, {\"rung\": 5, \"start_step\": 12, \"instructions\": [\"LD X002\", \"MOV K123 D0\"], \"steps\": [12, 13]}, {\"rung\": 6, \"start_step\": 18, \"instructions\": [\"LD X003\", \"INCP D1\"], \"steps\": [18, 19]}, {\"rung\": 7, \"start_step\": 22, \"instructions\": [\"LD X004\", \"OUT C0 K3\"], \"steps\": [22, 23]}, {\"rung\": 8, \"start_step\": 26, \"instructions\": [\"LD C0\", \"OUT Y002\"], \"steps\": [26, 27]}, {\"rung\": 9, \"start_step\": 28, \"instructions\": [\"LD X005\", \"RST C0\"], \"steps\": [28, 29]}, {\"rung\": 10, \"start_step\": 31, \"instructions\": [\"LD X060\", \"AND X017\", \"ANI X011\", \"OUT M1000\"], \"steps\": [31, 32, 33, 34]}, {\"rung\": 11, \"start_step\": 35, \"instructions\": [\"LD X067\", \"OR M1001\", \"ANI X031\", \"AND M1000\", \"OUT M1001\"], \"steps\": [35, 36, 37, 38, 39], \"statement\": \"Nhom 2: dieu khien rung 11 den 20\"}, {\"rung\": 12, \"start_step\": 40, \"instructions\": [\"LD X063\", \"AND X067\", \"LD X015\", \"ANI X055\", \"ORB\", \"OUT M1002\"], \"steps\": [40, 41, 42, 43, 44, 45]}, {\"rung\": 13, \"start_step\": 46, \"instructions\": [\"LD M1000\", \"MPS\", \"AND X015\", \"OUT M1003\", \"MPP\", \"ANI X025\", \"OUT M1004\"], \"steps\": [46, 47, 48, 49, 50, 51, 52], \"notes\": {\"52\": \"Ngo ra rung 13\"}}, {\"rung\": 14, \"start_step\": 53, \"instructions\": [\"LD M1004\", \"OUT T10 K8\"], \"steps\": [53, 54]}, {\"rung\": 15, \"start_step\": 57, \"instructions\": [\"LD M1004\", \"MOV K429 D100\"], \"steps\": [57, 58]}, {\"rung\": 16, \"start_step\": 63, \"instructions\": [\"LD M1004\", \"ADD D100 K5 D101\"], \"steps\": [63, 64]}, {\"rung\": 17, \"start_step\": 71, \"instructions\": [\"LD X010\", \"OR X070\", \"LD X064\", \"OR X043\", \"ANB\", \"OUT M1005\"], \"steps\": [71, 72, 73, 74, 75, 76]}, {\"rung\": 18, \"start_step\": 77, \"instructions\": [\"LDI M1001\", \"AND X025\", \"SET M1006\"], \"steps\": [77, 78, 79]}, {\"rung\": 19, \"start_step\": 80, \"instructions\": [\"LD X070\", \"RST M1006\"], \"steps\": [80, 81]}, {\"rung\": 20, \"start_step\": 82, \"instructions\": [\"LD M1000\", \"OUT C10 K26\"], \"steps\": [82, 83]}, {\"rung\": 21, \"start_step\": 86, \"instructions\": [\"LD M1006\", \"OUT Y010\"], \"steps\": [86, 87], \"statement\": \"Nhom 3: dieu khien rung 21 den 30\"}, {\"rung\": 22, \"start_step\": 88, \"instructions\": [\"LD M1002\", \"AND X073\", \"ANI X012\", \"OUT M1007\"], \"steps\": [88, 89, 90, 91]}, {\"rung\": 23, \"start_step\": 92, \"instructions\": [\"LD X066\", \"OR M1008\", \"ANI X045\", \"AND M1006\", \"OUT M1008\"], \"steps\": [92, 93, 94, 95, 96]}, {\"rung\": 24, \"start_step\": 97, \"instructions\": [\"LD M1004\", \"AND X075\", \"LD X077\", \"ANI X037\", \"ORB\", \"OUT M1009\"], \"steps\": [97, 98, 99, 100, 101, 102], \"notes..."
+  },
+  {
+   "step": "3 gx_edit_rungs (200 replace)",
+   "seconds": 3.79,
+   "ok": true,
+   "error": null,
+   "result": "{\"ok\": true, \"method\": \"csv\", \"changes\": [{\"edit\": 1, \"op\": \"replace\", \"rung\": 10, \"start_step\": 31, \"before\": [\"LD X060\", \"AND X017\", \"ANI X011\", \"OUT M1000\"], \"after\": [\"LD X60\", \"ANI X17\", \"AND X11\", \"OUT M1000\"]}, {\"edit\": 2, \"op\": \"replace\", \"rung\": 11, \"start_step\": 35, \"before\": [\"LD X067\", \"OR M1001\", \"ANI X031\", \"AND M1000\", \"OUT M1001\"], \"after\": [\"LD X67\", \"ORI M1001\", \"AND X31\", \"ANI M1000\", \"OUT M1001\"]}, {\"edit\": 3, \"op\": \"replace\", \"rung\": 13, \"start_step\": 46, \"before\": [\"LD M1000\", \"MPS\", \"AND X015\", \"OUT M1003\", \"MPP\", \"ANI X025\", \"OUT M1004\"], \"after\": [\"LD M1000\", \"MPS\", \"ANI X15\", \"OUT M1003\", \"MPP\", \"AND X25\", \"OUT M1004\"], \"notes_kept\": 1}, {\"edit\": 4, \"op\": \"replace\", \"rung\": 15, \"start_step\": 57, \"before\": [\"LD M1004\", \"MOV K429 D100\"], \"after\": [\"LD M1004\", \"MOV K430 D100\"]}, {\"edit\": 5, \"op\": \"replace\", \"rung\": 16, \"start_step\": 63, \"before\": [\"LD M1004\", \"ADD D100 K5 D101\"], \"after\": [\"LD M1004\", \"ADD D100 K6 D101\"]}, {\"edit\": 6, \"op\": \"replace\", \"rung\": 19, \"start_step\": 80, \"before\": [\"LD X070\", \"RST M1006\"], \"after\": [\"LDI X70\", \"RST M1006\"]}, {\"edit\": 7, \"op\": \"replace\", \"rung\": 20, \"start_step\": 82, \"before\": [\"LD M1000\", \"OUT C10 K26\"], \"after\": [\"LD M1000\", \"OUT C10 K27\"]}, {\"edit\": 8, \"op\": \"replace\", \"rung\": 23, \"start_step\": 92, \"before\": [\"LD X066\", \"OR M1008\", \"ANI X045\", \"AND M1006\", \"OUT M1008\"], \"after\": [\"LD X66\", \"ORI M1008\", \"AND X45\", \"ANI M1006\", \"OUT M1008\"]}, {\"edit\": 9, \"op\": \"replace\", \"rung\": 25, \"start_step\": 103, \"before\": [\"LD M1001\", \"MPS\", \"AND X012\", \"OUT M1010\", \"MPP\", \"ANI X062\", \"OUT M1011\"], \"after\": [\"LD M1001\", \"MPS\", \"ANI X12\", \"OUT M1010\", \"MPP\", \"AND X62\", \"OUT M1011\"]}, {\"edit\": 10, \"op\": \"replace\", \"rung\": 26, \"start_step\": 110, \"before\": [\"LD M1004\", \"OUT T11 K15\"], \"after\": [\"LD M1004\", \"OUT T11 K16\"]}, {\"edit\": 11, \"op\": \"replace\", \"rung\": 27, \"start_step\": 114, \"before\": [\"LD X077\", \"MOV K103 D102\"], \"after\": [\"LD X77\", \"MOV K104 D102\"]}, {\"edit\": 12, \"op\": \"replace\", \"rung\": 29, \"start_step\": 128, \"before\": [\"LD M1005\", \"OR X025\", \"LD X064\", \"OR X063\", \"ANB\", \"OUT M1012\"], \"after\": [\"LD M1005\", \"ORI X25\", \"LD X64\", \"ORI X63\", \"ANB\", \"OUT M1012\"]}, {\"edit\": 13, \"op\": \"replace\", \"rung\": 30, \"start_step\": 134, \"before\": [\"LDI X056\", \"AND X060\", \"SET M1013\"], \"after\": [\"LDI X56\", \"ANI X60\", \"SET M1013\"]}, {\"edit\": 14, \"op\": \"replace\", \"rung\": 31, \"start_step\": 137, \"before\": [\"LD X022\", \"RST M1013\"], \"after\": [\"LDI X22\", \"RST M1013\"]}, {\"edit\": 15, \"op\": \"replace\", \"rung\": 33, \"start_step\": 143, \"before\": [\"LD M1004\", \"OUT Y011\"], \"after\": [\"LDI M1004\", \"OUT Y11\"]}, {\"edit\": 16, \"op\": \"replace\", \"rung\": 34, \"start_step\": 145, \"before\": [\"LD X060\", \"AND X064\", \"ANI X053\", \"OUT M1014\"], \"after\": [\"LD X60\", \"ANI X64\", \"AND X53\", \"OUT M1014\"]}, {\"edit\": 17, \"op\": \"replace\", \"rung\": 35, \"start_step\": 149, \"before\": [\"LD X026\", \"OR M1015\", \"ANI X063\", \"AND M1012\", \"OUT M1015\"], \"after\": [\"LD X26\", \"ORI M1015\", \"AND X63\", \"ANI M1012\", \"OUT M1015\"], \"notes_kept\": 1}, {\"edit\": 18, \"op\"..."
+  }
+ ],
+ "started": "2026-11-24 21:19:30",
+ "method": "csv",
+ "saved": true,
+ "edit_seconds_total": 4.68,
+ "total_seconds": 7.93,
+ "verify": {
+  "instructions_expected": 1175,
+  "instructions_in_gx": 1175,
+  "program_identical": true,
+  "rungs": 330,
+  "statements": 33,
+  "notes": 32,
+  "statements_before": 33,
+  "notes_before": 32,
+  "file_mtime": "21:19:38"
+ },
+ "finished": "2026-11-24 21:19:39"
+}

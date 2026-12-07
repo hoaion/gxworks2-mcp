@@ -1,0 +1,15 @@
+{
+  "_note": "Copy thanh profiles.json, sua theo PLC parameter, roi dat GXMCP_PROFILE_FILE tro toi file nay.",
+  "Q": {
+    "devices": {
+      "M": {"base": 10, "max": 16383, "kind": "bit"},
+      "D": {"base": 10, "max": 20479, "kind": "word"}
+    }
+  },
+  "MYLINE": {
+    "base": "FX3U",
+    "devices": {
+      "D": {"base": 10, "max": 7999, "kind": "word"}
+    }
+  }
+}
