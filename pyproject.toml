@@ -7,6 +7,7 @@ name = "gxworks2-mcp"
 version = "0.6.3"
 description = "MCP server for offline programming of Mitsubishi GX Works2 (ladder mnemonic + ST)"
 requires-python = ">=3.10"
+license = {text = "MIT"}
 dependencies = [
   "mcp>=1.2,<2",
   "openpyxl>=3.1",

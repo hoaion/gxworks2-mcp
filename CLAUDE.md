@@ -301,7 +301,7 @@ ActProtocolType 0x06, ActCpuType FX3U 0x208 / FX3G 0x209. Read T0 via `TN0` (val
 5. Codex on this machine also has another MCP `gxworks-agent` (C:\PLC AI\...) that may conflict - the user has not decided to disable it.
 6. Clean up old copies on the Desktop: `Desktop\gxworks2-mcp\`, `gxworks2-mcp.zip`, `gxworks2-mcp-v0.2.0.zip`;
    repackage version 0.5.0.
-7. Possibly write a Skill (PLC programming workflow), add a LICENSE if shared publicly.
+7. Possibly write a Skill (PLC programming workflow). LICENSE: MIT (added 2026-12-07).
 
 ## When editing code
 - Edit in `src\`, then `gx_reload_code` (new tool -> restart the agent).

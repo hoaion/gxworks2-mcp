@@ -171,3 +171,7 @@ GX Simulator2 runs. Make sure the machine is safe before allowing STOP/RUN.
 | "GX Works2 window not found" | Open GX Works2 (or use `gx_open_project`) |
 | Keys go nowhere / wrong place | Same privilege level for GX Works2 and the agent; don't touch mouse/keyboard meanwhile |
 | Moved the folder | Run `install.bat` again (paths are absolute) |
+
+## License
+
+MIT - see [LICENSE](LICENSE).

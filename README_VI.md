@@ -144,3 +144,7 @@ bật/tắt simulator) chạy xong rồi mới dừng. `GXMCP_ESC_STOP=0` tắt 
 | "GX Works2 window not found" | Mở GX Works2 trước, hoặc dùng `gx_open_project` |
 | Gõ không ăn / sai chỗ | GX Works2 và agent cùng mức quyền; không đụng chuột/bàn phím |
 | Đã di chuyển thư mục | Chạy lại `install.bat` |
+
+## Giấy phép
+
+MIT - xem [LICENSE](LICENSE).
